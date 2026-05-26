@@ -1,0 +1,7 @@
+am file2.txt:1 
+are file1.txt:1 
+how file1.txt:1 
+hello file2.txt:1 file1.txt:1 
+hi file2.txt:1 file1.txt:1 
+i file2.txt:1 
+you file1.txt:1 
